@@ -1,0 +1,5 @@
+skynav
+*.exe
+*.o
+arial.ttf
+.vs/
